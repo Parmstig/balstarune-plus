@@ -1,0 +1,6 @@
+.godot/
+# text-to-speech program (172 MB, switched off in the game)
+tools/piper/
+# raw OpenStreetMap export, can be fetched again
+tools/balsta.json
+__pycache__/
